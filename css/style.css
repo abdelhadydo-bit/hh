@@ -1,0 +1,540 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 24px;
+}
+
+header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),
+    url(../images/bg.jpg);
+  background-size: cover;
+  backdrop-filter: rgba(0, 0, 0, 0.224);
+  background-position: center;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  background-attachment: fixed;
+  height: 100vh;
+}
+
+.op {
+  opacity: 0.9;
+}
+.op ul li a::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0px;
+  left: 0;
+  width: 0;
+  opacity: 0;
+  background-color: #000000;
+  transition: all 0.4s ease-in-out 0s;
+}
+
+.navbar a:hover:before,
+.navbar li:hover > a:before,
+.navbar .active:before,
+.navbar.active:before {
+  width: 80%;
+  opacity: 1;
+  transition: all 0.4s ease-in-out 0s;
+}
+
+.inner-header h5 {
+  font-size: 3.438rem;
+  font-weight: 800;
+}
+
+.links-header {
+  width: 150%;
+  position: absolute;
+  transform: translateX(-20%);
+}
+
+.links-bgcircle {
+  border: 3px solid black;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  background-color: #000000;
+  text-align: center;
+}
+
+.image-designer img {
+  width: 90%;
+  vertical-align: middle;
+}
+
+.image-designer::after {
+  content: "";
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  width: 80%;
+  height: 80%;
+  position: absolute;
+  left: -10px;
+  top: 140px;
+  z-index: -9999;
+}
+
+.heading {
+  color: #343434;
+  font-weight: 800;
+  line-height: 33px;
+  font-size: 1.875rem;
+}
+
+.style-span {
+  color: #999999;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 20px;
+}
+
+.para-style {
+  color: #748182;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.progress-bar-style {
+  height: 25px;
+}
+
+.span-style {
+  width: 20%;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.btn-style {
+  border: 3px solid black;
+  border-radius: 4px;
+  background-color: #000000;
+  color: white;
+  width: 160px;
+  height: 40px;
+  font-size: 13px;
+  font-family: "Poppins", sans-serif;
+  transition: ease-out 0.5s;
+}
+
+.btn-style1 {
+  border: 1px solid black;
+  border-radius: 4px;
+  background-color: white;
+  color: #373737;
+  width: 140px;
+  height: 40px;
+  font-size: 13px;
+  font-family: "Poppins", sans-serif;
+  transition: ease-out 0.5s;
+}
+
+.btn-style1:hover {
+  border: 3px solid black;
+  border-radius: 4px;
+  background-color: #000000;
+  color: white;
+  transition: ease-out 0.5s;
+}
+
+.btn-style:hover {
+  border: 1px solid black;
+  border-radius: 4px;
+  background-color: white;
+  color: #373737;
+  transition: ease-out 0.5s;
+}
+
+#services {
+  background-color: #f7f7f7;
+}
+
+.circle-icn {
+  background-color: #f7f7f7;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  line-height: 80px;
+  transition: all linear 0.3s;
+}
+
+.circle-icn i {
+  font-size: 1.875rem;
+}
+
+.adjust-h6 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.adjust-p {
+  color: #748182;
+  line-height: 22px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+.card:hover .circle-icn {
+  background-color: #000000;
+  transition: linear 0.3s;
+}
+
+.card:hover .circle-icn i {
+  color: white;
+  transition: linear 0.3s;
+}
+
+.adjust-services {
+  font-size: 2.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  color: #343434;
+  line-height: 44px;
+}
+
+.adjust-services::after {
+  content: "";
+  background-image: url(../images/dots.png);
+  background-repeat: repeat-x;
+  width: 15%;
+  height: 50px;
+  position: absolute;
+  bottom: -110%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.items-over-img {
+  text-align: center;
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  background-color: white;
+  opacity: 0;
+  z-index: 9999;
+  transform: translateY(-5%);
+  transition: all ease-in-out 0.5s;
+}
+
+.items-over-img:hover {
+  opacity: 1;
+  transform: translateY(0%);
+  transition: all ease-in-out 0.5s;
+}
+
+.items-over-img h6 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.icn i {
+  color: #ffffff;
+  background-color: #000000;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  transition: all ease-in-out 0.5s;
+}
+
+.icn:hover i {
+  color: black;
+  background: white;
+  border: 1px solid black;
+  transition: all ease-in-out 0.5s;
+}
+
+.style-bttn {
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+}
+
+#testmonials {
+  background-color: #f7f7f7;
+}
+
+.para-styleing {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.938rem;
+  font-weight: 400;
+  color: #748182;
+}
+
+.h6-style {
+  color: #343434;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin: 0;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #888888;
+}
+
+.carousel-item span {
+  color: #888888;
+  font-size: 0.75rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+
+.testmonials-adjust {
+  font-size: 2.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  color: #343434;
+  line-height: 44px;
+}
+
+.testmonials-text::after {
+  content: "";
+  background-image: url(../images/dots.png);
+  background-repeat: repeat-x;
+  width: 15%;
+  height: 50px;
+  position: absolute;
+  top: 16%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.users i {
+  font-size: 1.875rem;
+  line-height: 30px;
+}
+
+.users h3 {
+  font-size: 1.875rem;
+  font-weight: 900;
+  font-family: "Montserrat", sans-serif;
+  line-height: 24px;
+}
+
+.users p {
+  color: #748182;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+#team {
+  background-color: #f7f7f7;
+}
+
+.adjust-team {
+  font-size: 2.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  color: #343434;
+  line-height: 44px;
+}
+
+.adjust-team::after {
+  content: "";
+  background-image: url(../images/dots.png);
+  background-repeat: repeat-x;
+  width: 15%;
+  height: 50px;
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.links-icons {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  background: white;
+  opacity: 0;
+  transform: rotateY(180deg) scale(0.5);
+  transition: all 0.5s;
+}
+
+.image-card:hover .links-icons {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  background: white;
+  opacity: 1;
+  transform: rotateY(360deg);
+  transform: scale(1);
+  transition: all 0.5s;
+}
+
+.image-card {
+  overflow: hidden;
+}
+
+.image-card img {
+  transform: scale(1);
+  transition: all 0.5s;
+}
+
+.image-card:hover img {
+  transform: scale(1.3);
+  transition: all 0.5s;
+}
+
+.links-icons a {
+  text-decoration: none;
+  border: 1px solid black;
+  width: 40px;
+  height: 40px;
+  background-color: #000000;
+  border-radius: 50%;
+  line-height: 40px;
+  text-align: center;
+  transition: all 0.5s;
+}
+
+.links-icons a:hover {
+  background-color: white;
+  transition: all 0.5s;
+}
+
+.links-icons a:hover i {
+  transition: all 0.5s;
+  color: #000000;
+}
+
+.links-icons i {
+  font-size: 1.25rem;
+  color: white;
+}
+
+.adjust-card-body {
+  background-color: #5b5b5b;
+}
+
+.adjust-card-body h4 {
+  color: white;
+  line-height: 1.719rem;
+  font-size: 1.563rem;
+  font-weight: 500;
+}
+.adjust-card-body h5 {
+  color: white;
+  line-height: 1.2rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.adjust-contact {
+  font-size: 2.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  color: #343434;
+  line-height: 44px;
+}
+
+.adjust-contact::after {
+  content: "";
+  background-image: url(../images/dots.png);
+  background-repeat: repeat-x;
+  width: 15%;
+  height: 50px;
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.address-style-icn i {
+  color: black;
+  font-size: 1.563rem;
+  border-radius: 50%;
+  background-color: #f4f4f4;
+  height: 50px;
+  width: 50px;
+  line-height: 50px;
+  transition: all 0.5s;
+}
+
+.address-style-icn:hover i {
+  color: #eeeeee;
+  font-size: 1.563rem;
+  border-radius: 50%;
+  background-color: black;
+  height: 50px;
+  width: 50px;
+  line-height: 50px;
+  transition: all 0.5s;
+}
+
+.styleing-h6 {
+  color: #343434;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.style-text {
+  color: #748182;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  line-height: 24px;
+}
+
+.inputs-styling {
+  width: 100%;
+  padding: 5px 10px;
+  border: 1px solid #F4F4F4;
+  background-color: #f4f4f4;
+  border-radius: 5px;
+  color: #000000;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+}
+
+.textarea-styling {
+  width: 98%;
+  padding: 12px 15px;
+  color: #000000;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  border: 1px solid #f4f4f4;
+  background-color: #f4f4f4;
+}
+
+.btn-send {
+  text-decoration: none;
+  border: 0;
+  padding: 10px 30px;
+  background-color: black;
+  border-radius: 10px;
+  color: white;
+  margin: 10px 0;
+  
+  transition: all 0.5s;
+}
+
+.btn-send:hover {
+  background-color: white;
+  border: 1px solid black;
+  color: black;
+  transition: all 0.5s;
+}
